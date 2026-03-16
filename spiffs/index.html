@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ESP32 LED</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        text-align: center;
+        padding-top: 40px;
+      }
+
+      h2 {
+        color: #333;
+        margin-bottom: 30px;
+      }
+
+      button {
+        width: 120px;
+        height: 50px;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin: 10px;
+        transition: 0.2s;
+      }
+
+      .on {
+        background-color: #28a745;
+        color: white;
+      }
+
+      .off {
+        background-color: #dc3545;
+        color: white;
+      }
+
+      button:hover {
+        opacity: 0.85;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h2>ESP32 LED Control (STA)</h2>
+
+    <a href="/led?state=on">
+      <button class="on">ON</button>
+    </a>
+
+    <a href="/led?state=off">
+      <button class="off">OFF</button>
+    </a>
+  </body>
+</html>
